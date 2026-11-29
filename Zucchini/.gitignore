@@ -1,0 +1,57 @@
+# Unreal Engine generated folders
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+.vscode/
+*.sln
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+
+# Compiled binaries
+*.dll
+*.exe
+*.pdb
+*.obj
+*.lib
+*.exp
+*.app
+*.ipa
+
+# Unreal-generated files
+*.opensdf
+*.sdf
+*.tmp
+*.cache
+*.log
+
+# Crash reports
+crashinfo--*
+CrashReportClient/
+
+# Mac
+.DS_Store
+*.xcworkspace
+*.xcodeproj
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# Build artifacts
+Build/
+
+# Unreal Editor backups
+*.bak
+*.orig
